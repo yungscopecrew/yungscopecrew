@@ -1,16 +1,13 @@
-## Hi there 👋
+### hello from Malaysia, i'm yungscopecrew 👋
 
-<!--
-**yungscopecrew/yungscopecrew** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Crafting smooth cross-platform mobile apps with Flutter & React Native. Based in Malaysia.
 
-Here are some ideas to get you started:
+- 🎯 This year's goal: ship something every month
+- 💬 Ask me about Dart
+- 🧩 I like small tools that do one thing well
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=yungscopecrew&hide_border=true&theme=gruvbox" alt="Commit streak" />
+
+<img width="99%" src="https://github-readme-activity-graph.vercel.app/graph?username=yungscopecrew&hide_border=true&theme=react-dark" alt="Contribution graph" />
+
+<img src="https://img.shields.io/badge/Flutter-e3b341?style=for-the-badge&logoColor=white" alt="Flutter" /> <img src="https://img.shields.io/badge/Dart-e3b341?style=for-the-badge&logoColor=white" alt="Dart" /> <img src="https://img.shields.io/badge/Firebase-e3b341?style=for-the-badge&logoColor=white" alt="Firebase" /> <img src="https://img.shields.io/badge/TypeScript-e3b341?style=for-the-badge&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/React%20Native-e3b341?style=for-the-badge&logoColor=white" alt="React Native" />
